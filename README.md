@@ -41,7 +41,7 @@ Mình quan tâm đến giao diện dễ dùng, cấu trúc ứng dụng rõ ràn
 Danh sách được tổng hợp tự động từ mã nguồn của các repository công khai.
 
 <!-- LANGUAGES:START -->
-`Vue` · `Java` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `ShaderLab` · `C#` · `Go` · `PHP` · `Wolfram Language` · `HLSL` · `Batchfile`
+`Java` · `Vue` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `ShaderLab` · `C#` · `Go` · `PHP` · `Wolfram Language` · `Python` · `HLSL` · `GLSL` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Dự án
@@ -51,6 +51,7 @@ Danh sách được đồng bộ tự động mỗi ngày. Để cập nhật ng
 <!-- REPOSITORIES:START -->
 | Dự án | Mô tả | Ngôn ngữ chính |
 |---|---|---|
+| [PixeoValley](https://github.com/dangkhoa2004/PixeoValley) | — | Java |
 | [Japanizz](https://github.com/dangkhoa2004/Japanizz) | — | C# |
 | [SantaLunaBay-2026-11-21_11-11-00](https://github.com/dangkhoa2004/SantaLunaBay-2026-11-21_11-11-00) | — | C# |
 | [SantaLunaBay](https://github.com/dangkhoa2004/SantaLunaBay) | — | ShaderLab |
