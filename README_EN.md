@@ -41,7 +41,7 @@ I care about clear interfaces, maintainable application structure, and how the f
 Automatically collected from the source code in my public repositories.
 
 <!-- LANGUAGES:START -->
-`Java` · `Vue` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `ShaderLab` · `C#` · `Go` · `PHP` · `Python` · `Wolfram Language` · `HLSL` · `GLSL` · `Batchfile`
+`Java` · `Vue` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `ShaderLab` · `Python` · `C#` · `Go` · `PHP` · `Wolfram Language` · `HLSL` · `GLSL` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Projects

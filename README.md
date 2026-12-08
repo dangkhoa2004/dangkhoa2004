@@ -41,7 +41,7 @@ Mình quan tâm đến giao diện dễ dùng, cấu trúc ứng dụng rõ ràn
 Danh sách được tổng hợp tự động từ mã nguồn của các repository công khai.
 
 <!-- LANGUAGES:START -->
-`Java` · `Vue` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `ShaderLab` · `C#` · `Go` · `PHP` · `Python` · `Wolfram Language` · `HLSL` · `GLSL` · `Batchfile`
+`Java` · `Vue` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `ShaderLab` · `Python` · `C#` · `Go` · `PHP` · `Wolfram Language` · `HLSL` · `GLSL` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Dự án
