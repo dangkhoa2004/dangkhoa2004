@@ -19,29 +19,29 @@
 <text x="32" y="224" fill="#f5f5f5" font-size="17" font-weight="600">Ngôn ngữ sử dụng nhiều nhất</text>
 <line x1="32" y1="239" x2="868" y2="239" stroke="#30363d"/>
 <text x="32" y="274" fill="#e5e5e5" font-size="13" font-weight="500">Java</text>
-<text x="362" y="274" fill="#a3a3a3" font-size="12" font-weight="400">50.0%</text>
+<text x="362" y="274" fill="#a3a3a3" font-size="12" font-weight="400">53.8%</text>
 <rect x="32" y="284" width="380" height="7" rx="3" fill="#30363d"/>
-<rect x="32" y="284" width="190" height="7" rx="3" fill="#f5f5f5"/>
+<rect x="32" y="284" width="205" height="7" rx="3" fill="#f5f5f5"/>
 <text x="460" y="274" fill="#e5e5e5" font-size="13" font-weight="500">Vue</text>
-<text x="790" y="274" fill="#a3a3a3" font-size="12" font-weight="400">17.0%</text>
+<text x="790" y="274" fill="#a3a3a3" font-size="12" font-weight="400">15.3%</text>
 <rect x="460" y="284" width="380" height="7" rx="3" fill="#30363d"/>
-<rect x="460" y="284" width="65" height="7" rx="3" fill="#d4d4d4"/>
+<rect x="460" y="284" width="58" height="7" rx="3" fill="#d4d4d4"/>
 <text x="32" y="329" fill="#e5e5e5" font-size="13" font-weight="500">JavaScript</text>
-<text x="362" y="329" fill="#a3a3a3" font-size="12" font-weight="400">9.0%</text>
+<text x="362" y="329" fill="#a3a3a3" font-size="12" font-weight="400">8.1%</text>
 <rect x="32" y="339" width="380" height="7" rx="3" fill="#30363d"/>
-<rect x="32" y="339" width="34" height="7" rx="3" fill="#a3a3a3"/>
+<rect x="32" y="339" width="31" height="7" rx="3" fill="#a3a3a3"/>
 <text x="460" y="329" fill="#e5e5e5" font-size="13" font-weight="500">CSS</text>
-<text x="790" y="329" fill="#a3a3a3" font-size="12" font-weight="400">7.1%</text>
+<text x="790" y="329" fill="#a3a3a3" font-size="12" font-weight="400">6.4%</text>
 <rect x="460" y="339" width="380" height="7" rx="3" fill="#30363d"/>
-<rect x="460" y="339" width="27" height="7" rx="3" fill="#737373"/>
+<rect x="460" y="339" width="24" height="7" rx="3" fill="#737373"/>
 <text x="32" y="384" fill="#e5e5e5" font-size="13" font-weight="500">TypeScript</text>
-<text x="362" y="384" fill="#a3a3a3" font-size="12" font-weight="400">3.9%</text>
+<text x="362" y="384" fill="#a3a3a3" font-size="12" font-weight="400">3.5%</text>
 <rect x="32" y="394" width="380" height="7" rx="3" fill="#30363d"/>
-<rect x="32" y="394" width="15" height="7" rx="3" fill="#525252"/>
+<rect x="32" y="394" width="13" height="7" rx="3" fill="#525252"/>
 <text x="460" y="384" fill="#e5e5e5" font-size="13" font-weight="500">HTML</text>
-<text x="790" y="384" fill="#a3a3a3" font-size="12" font-weight="400">3.3%</text>
+<text x="790" y="384" fill="#a3a3a3" font-size="12" font-weight="400">3.0%</text>
 <rect x="460" y="394" width="380" height="7" rx="3" fill="#30363d"/>
-<rect x="460" y="394" width="12" height="7" rx="3" fill="#404040"/>
+<rect x="460" y="394" width="11" height="7" rx="3" fill="#404040"/>
 <line x1="32" y1="425" x2="868" y2="425" stroke="#30363d"/>
 <text x="32" y="452" fill="#a3a3a3" font-size="13" font-weight="600">Dự án cập nhật gần đây</text>
 <text x="250" y="452" fill="#e5e5e5" font-size="13" font-weight="400">Amberleaf</text>
