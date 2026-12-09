@@ -41,7 +41,7 @@ I care about clear interfaces, maintainable application structure, and how the f
 Automatically collected from the source code in my public repositories.
 
 <!-- LANGUAGES:START -->
-`Java` · `Vue` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `ShaderLab` · `Python` · `C#` · `Go` · `PHP` · `Wolfram Language` · `HLSL` · `GLSL` · `Batchfile`
+`Java` · `Vue` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `ShaderLab` · `Python` · `C#` · `Go` · `PHP` · `Wolfram Language` · `HLSL` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Projects
@@ -51,8 +51,8 @@ This list syncs from GitHub once a day. To refresh it sooner, run **Sync public 
 <!-- REPOSITORIES:START -->
 | Repository | Main language |
 |---|---|
+| [PixeoDungeon](https://github.com/dangkhoa2004/PixeoDungeon) | Java |
 | [Amberleaf](https://github.com/dangkhoa2004/Amberleaf) | Java |
-| [PixeoValley](https://github.com/dangkhoa2004/PixeoValley) | Java |
 | [Japanizz](https://github.com/dangkhoa2004/Japanizz) | C# |
 | [SantaLunaBay-2026-11-21_11-11-00](https://github.com/dangkhoa2004/SantaLunaBay-2026-11-21_11-11-00) | C# |
 | [SantaLunaBay](https://github.com/dangkhoa2004/SantaLunaBay) | ShaderLab |
