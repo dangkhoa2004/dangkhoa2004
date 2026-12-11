@@ -51,7 +51,6 @@ This list syncs from GitHub once a day. To refresh it sooner, run **Sync public 
 <!-- REPOSITORIES:START -->
 | Repository | Main language |
 |---|---|
-| [PixeoDungeon](https://github.com/dangkhoa2004/PixeoDungeon) | Java |
 | [Amberleaf](https://github.com/dangkhoa2004/Amberleaf) | Java |
 | [Japanizz](https://github.com/dangkhoa2004/Japanizz) | C# |
 | [SantaLunaBay-2026-11-21_11-11-00](https://github.com/dangkhoa2004/SantaLunaBay-2026-11-21_11-11-00) | C# |

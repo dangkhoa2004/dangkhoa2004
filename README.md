@@ -51,7 +51,6 @@ Danh sách được đồng bộ tự động mỗi ngày. Để cập nhật ng
 <!-- REPOSITORIES:START -->
 | Dự án | Mô tả | Ngôn ngữ chính |
 |---|---|---|
-| [PixeoDungeon](https://github.com/dangkhoa2004/PixeoDungeon) | — | Java |
 | [Amberleaf](https://github.com/dangkhoa2004/Amberleaf) | — | Java |
 | [Japanizz](https://github.com/dangkhoa2004/Japanizz) | — | C# |
 | [SantaLunaBay-2026-11-21_11-11-00](https://github.com/dangkhoa2004/SantaLunaBay-2026-11-21_11-11-00) | — | C# |
