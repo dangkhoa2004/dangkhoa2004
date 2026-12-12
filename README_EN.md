@@ -41,7 +41,7 @@ I care about clear interfaces, maintainable application structure, and how the f
 Automatically collected from the source code in my public repositories.
 
 <!-- LANGUAGES:START -->
-`Java` · `Vue` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `ShaderLab` · `Python` · `C#` · `Go` · `PHP` · `Wolfram Language` · `HLSL` · `Batchfile`
+`Vue` · `Java` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `Go` · `PHP` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Projects
@@ -51,10 +51,7 @@ This list syncs from GitHub once a day. To refresh it sooner, run **Sync public 
 <!-- REPOSITORIES:START -->
 | Repository | Main language |
 |---|---|
-| [Amberleaf](https://github.com/dangkhoa2004/Amberleaf) | Java |
-| [Japanizz](https://github.com/dangkhoa2004/Japanizz) | C# |
-| [SantaLunaBay-2026-11-21_11-11-00](https://github.com/dangkhoa2004/SantaLunaBay-2026-11-21_11-11-00) | C# |
-| [SantaLunaBay](https://github.com/dangkhoa2004/SantaLunaBay) | ShaderLab |
+| [CuaHangHoangNhan](https://github.com/dangkhoa2004/CuaHangHoangNhan) | Vue |
 | [pos_app](https://github.com/dangkhoa2004/pos_app) | Java |
 | [frontend-cineboo](https://github.com/dangkhoa2004/frontend-cineboo) | Vue |
 | [dangkhoa_project](https://github.com/dangkhoa2004/dangkhoa_project) | PHP |
