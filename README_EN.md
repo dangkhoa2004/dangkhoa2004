@@ -41,7 +41,7 @@ I care about clear interfaces, maintainable application structure, and how the f
 Automatically collected from the source code in my public repositories.
 
 <!-- LANGUAGES:START -->
-`Vue` · `Java` · `JavaScript` · `CSS` · `TypeScript` · `HTML` · `Go` · `PHP` · `Batchfile`
+`TypeScript` · `Vue` · `Java` · `CSS` · `JavaScript` · `HTML` · `Go` · `PHP` · `Shell` · `PowerShell` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Projects
@@ -51,6 +51,9 @@ This list syncs from GitHub once a day. To refresh it sooner, run **Sync public 
 <!-- REPOSITORIES:START -->
 | Repository | Main language |
 |---|---|
+| [50Website](https://github.com/dangkhoa2004/50Website) | Vue |
+| [haohoctap](https://github.com/dangkhoa2004/haohoctap) | TypeScript |
+| [GonGheProject](https://github.com/dangkhoa2004/GonGheProject) | TypeScript |
 | [CuaHangHoangNhan](https://github.com/dangkhoa2004/CuaHangHoangNhan) | Vue |
 | [pos_app](https://github.com/dangkhoa2004/pos_app) | Java |
 | [frontend-cineboo](https://github.com/dangkhoa2004/frontend-cineboo) | Vue |
