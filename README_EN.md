@@ -41,7 +41,7 @@ I care about clear interfaces, maintainable application structure, and how the f
 Automatically collected from the source code in my public repositories.
 
 <!-- LANGUAGES:START -->
-`TypeScript` · `Vue` · `Java` · `CSS` · `JavaScript` · `HTML` · `Go` · `PHP` · `Shell` · `PowerShell` · `Batchfile`
+`TypeScript` · `Vue` · `Java` · `CSS` · `JavaScript` · `HTML` · `Shell` · `PowerShell` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Projects
@@ -51,18 +51,12 @@ This list syncs from GitHub once a day. To refresh it sooner, run **Sync public 
 <!-- REPOSITORIES:START -->
 | Repository | Main language |
 |---|---|
-| [50Website](https://github.com/dangkhoa2004/50Website) | Vue |
 | [haohoctap](https://github.com/dangkhoa2004/haohoctap) | TypeScript |
-| [GonGheProject](https://github.com/dangkhoa2004/GonGheProject) | TypeScript |
 | [CuaHangHoangNhan](https://github.com/dangkhoa2004/CuaHangHoangNhan) | Vue |
 | [pos_app](https://github.com/dangkhoa2004/pos_app) | Java |
 | [frontend-cineboo](https://github.com/dangkhoa2004/frontend-cineboo) | Vue |
-| [dangkhoa_project](https://github.com/dangkhoa2004/dangkhoa_project) | PHP |
 | [Road-to-Fullstack](https://github.com/dangkhoa2004/Road-to-Fullstack) | Vue |
-| [HTML](https://github.com/dangkhoa2004/HTML) | JavaScript |
 | [badge-preview-service](https://github.com/dangkhoa2004/badge-preview-service) | JavaScript |
-| [golang-project](https://github.com/dangkhoa2004/golang-project) | Go |
-| [dangkh0a-profile](https://github.com/dangkhoa2004/dangkh0a-profile) | Vue |
 <!-- REPOSITORIES:END -->
 
 ## GitHub Analytics
