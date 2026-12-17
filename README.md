@@ -41,7 +41,7 @@ Mình quan tâm đến giao diện dễ dùng, cấu trúc ứng dụng rõ ràn
 Danh sách được tổng hợp tự động từ mã nguồn của các repository công khai.
 
 <!-- LANGUAGES:START -->
-`TypeScript` · `Vue` · `Java` · `CSS` · `JavaScript` · `HTML` · `Shell` · `PowerShell` · `Batchfile`
+`TypeScript` · `Vue` · `Rust` · `Java` · `CSS` · `JavaScript` · `Shell` · `HTML` · `PowerShell` · `Python` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Dự án
@@ -51,11 +51,12 @@ Danh sách được đồng bộ tự động mỗi ngày. Để cập nhật ng
 <!-- REPOSITORIES:START -->
 | Dự án | Mô tả | Ngôn ngữ chính |
 |---|---|---|
+| [Netra](https://github.com/dangkhoa2004/Netra) | — | Rust |
+| [Nexdo](https://github.com/dangkhoa2004/Nexdo) | Offline-first to-do list, daily planner and calendar for Windows 11. Built with Tauri, React and TypeScript. | TypeScript |
 | [haohoctap](https://github.com/dangkhoa2004/haohoctap) | — | TypeScript |
 | [CuaHangHoangNhan](https://github.com/dangkhoa2004/CuaHangHoangNhan) | — | Vue |
 | [pos_app](https://github.com/dangkhoa2004/pos_app) | Một ứng dụng quản lý bán hàng toàn diện phát triển bằng Java Swing, thiết kế theo mô hình MVC + UI Layered, hỗ trợ đầy đủ các tính năng quả… | Java |
 | [frontend-cineboo](https://github.com/dangkhoa2004/frontend-cineboo) | Vue là một dự án quản trị mạnh mẽ, được xây dựng trên nền tảng Vue.js 3 và Vite. Với kiến trúc dễ tùy biến, giao diện người dùng tinh gọn v… | Vue |
-| [Road-to-Fullstack](https://github.com/dangkhoa2004/Road-to-Fullstack) | Road to Fullstack: Nơi tôi "vật lộn" với code, "vỡ lẽ" ra nhiều điều, và dần dần biến những ý tưởng điên rồ thành ứng dụng web thực tế. Hãy… | Vue |
 | [badge-preview-service](https://github.com/dangkhoa2004/badge-preview-service) | Ứng dụng web nhỏ gọn cho phép người dùng chọn badge và xem mã nguồn HTML, CSS, JS để tùy biến theo nhu cầu. Xây dựng với HTML, Tailwind CSS… | JavaScript |
 <!-- REPOSITORIES:END -->
 
