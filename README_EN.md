@@ -41,7 +41,7 @@ I care about clear interfaces, maintainable application structure, and how the f
 Automatically collected from the source code in my public repositories.
 
 <!-- LANGUAGES:START -->
-`TypeScript` · `Vue` · `Rust` · `Java` · `CSS` · `JavaScript` · `Shell` · `HTML` · `PowerShell` · `Python` · `Batchfile`
+`TypeScript` · `Rust` · `Vue` · `Java` · `CSS` · `JavaScript` · `Shell` · `HTML` · `Kotlin` · `PowerShell` · `Python` · `NSIS` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Projects
@@ -51,6 +51,7 @@ This list syncs from GitHub once a day. To refresh it sooner, run **Sync public 
 <!-- REPOSITORIES:START -->
 | Repository | Main language |
 |---|---|
+| [Luvie](https://github.com/dangkhoa2004/Luvie) | TypeScript |
 | [Netra](https://github.com/dangkhoa2004/Netra) | Rust |
 | [Nexdo](https://github.com/dangkhoa2004/Nexdo) | TypeScript |
 | [haohoctap](https://github.com/dangkhoa2004/haohoctap) | TypeScript |
