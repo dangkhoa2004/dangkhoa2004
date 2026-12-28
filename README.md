@@ -41,7 +41,7 @@ Mình quan tâm đến giao diện dễ dùng, cấu trúc ứng dụng rõ ràn
 Danh sách được tổng hợp tự động từ mã nguồn của các repository công khai.
 
 <!-- LANGUAGES:START -->
-`TypeScript` · `Rust` · `Vue` · `Java` · `CSS` · `JavaScript` · `Shell` · `HTML` · `Kotlin` · `PowerShell` · `Python` · `NSIS` · `Batchfile`
+`TypeScript` · `HTML` · `Rust` · `Vue` · `Java` · `CSS` · `JavaScript` · `Shell` · `Kotlin` · `PowerShell` · `Python` · `NSIS` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Dự án
@@ -51,6 +51,9 @@ Danh sách được đồng bộ tự động mỗi ngày. Để cập nhật ng
 <!-- REPOSITORIES:START -->
 | Dự án | Mô tả | Ngôn ngữ chính |
 |---|---|---|
+| [KhoaForge](https://github.com/dangkhoa2004/KhoaForge) | Vietnamese UI component library and interactive design studio built with HTML, Tailwind CSS, and JavaScript. Features reusable components,… | HTML |
+| [KhoaVerse](https://github.com/dangkhoa2004/KhoaVerse) | Portfolio 3D tương tác của Đăng Khoa: website, ứng dụng và game. Next.js, React Three Fiber, TypeScript. | TypeScript |
+| [VoxLabs](https://github.com/dangkhoa2004/VoxLabs) | Giao diện trang chủ VoxLabs, nền tảng tạo giọng nói AI tiếng Việt và đa ngôn ngữ. | HTML |
 | [Luvie](https://github.com/dangkhoa2004/Luvie) | — | TypeScript |
 | [Netra](https://github.com/dangkhoa2004/Netra) | Privacy-first Windows 11 monitor: see which apps you actually use, how long, and what they do on the network — per-app traffic, connections… | Rust |
 | [Nexdo](https://github.com/dangkhoa2004/Nexdo) | Offline-first to-do list, daily planner and calendar for Windows 11. Built with Tauri, React and TypeScript. | TypeScript |
