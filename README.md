@@ -41,7 +41,7 @@ Mình quan tâm đến giao diện dễ dùng, cấu trúc ứng dụng rõ ràn
 Danh sách được tổng hợp tự động từ mã nguồn của các repository công khai.
 
 <!-- LANGUAGES:START -->
-`TypeScript` · `HTML` · `Rust` · `Vue` · `Java` · `CSS` · `JavaScript` · `Shell` · `Kotlin` · `PowerShell` · `Python` · `NSIS` · `Batchfile`
+`TypeScript` · `Rust` · `Vue` · `CSS` · `Java` · `HTML` · `JavaScript` · `Shell` · `Kotlin` · `PowerShell` · `Python` · `NSIS` · `Batchfile`
 <!-- LANGUAGES:END -->
 
 ## Dự án
@@ -51,7 +51,7 @@ Danh sách được đồng bộ tự động mỗi ngày. Để cập nhật ng
 <!-- REPOSITORIES:START -->
 | Dự án | Mô tả | Ngôn ngữ chính |
 |---|---|---|
-| [KhoaForge](https://github.com/dangkhoa2004/KhoaForge) | Vietnamese UI component library and interactive design studio built with HTML, Tailwind CSS, and JavaScript. Features reusable components,… | HTML |
+| [KhoaForge](https://github.com/dangkhoa2004/KhoaForge) | Vietnamese UI library and frontend project generator. Build ready-to-run projects with 12 frameworks, 150 components, 80 templates, 30 them… | TypeScript |
 | [KhoaVerse](https://github.com/dangkhoa2004/KhoaVerse) | Portfolio 3D tương tác của Đăng Khoa: website, ứng dụng và game. Next.js, React Three Fiber, TypeScript. | TypeScript |
 | [VoxLabs](https://github.com/dangkhoa2004/VoxLabs) | Giao diện trang chủ VoxLabs, nền tảng tạo giọng nói AI tiếng Việt và đa ngôn ngữ. | HTML |
 | [Luvie](https://github.com/dangkhoa2004/Luvie) | — | TypeScript |
